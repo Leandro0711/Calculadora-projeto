@@ -1,0 +1,82 @@
+/* Container da Calculadora */
+.calculator {
+    width: 320px;
+    margin: 100px auto;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: #f4f4f9;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Visor de entrada */
+  .calculator input {
+    width: 100%;
+    padding: 20px;
+    font-size: 2rem;
+    text-align: right;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background-color: #fff;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+  }
+  
+  /* Estilo dos botões */
+  .calculator .buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+  }
+  
+  .calculator button {
+    padding: 20px;
+    font-size: 1.5rem;
+    border: none;
+    border-radius: 10px;
+    background-color: #3498db;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .calculator button:hover {
+    background-color: #2980b9;
+  }
+  
+  .calculator button:active {
+    background-color: #1c5981;
+  }
+  
+  .calculator button:disabled {
+    background-color: #e0e0e0;
+    cursor: not-allowed;
+  }
+  
+  .calculator button:nth-child(4), .calculator button:nth-child(8), .calculator button:nth-child(12) {
+    background-color: #e67e22; /* Diferente cor para os operadores */
+  }
+  
+  .calculator button:nth-child(4):hover, .calculator button:nth-child(8):hover, .calculator button:nth-child(12):hover {
+    background-color: #d35400;
+  }
+  
+  .calculator button:nth-child(4):active, .calculator button:nth-child(8):active, .calculator button:nth-child(12):active {
+    background-color: #b03a2e;
+  }
+  
+  /* Responsividade para telas menores */
+  @media (max-width: 400px) {
+    .calculator {
+      width: 100%;
+      padding: 15px;
+    }
+  
+    .calculator input {
+      font-size: 1.8rem;
+    }
+  
+    .calculator button {
+      font-size: 1.2rem;
+      padding: 15px;
+    }
+  }
